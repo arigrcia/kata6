@@ -9,4 +9,7 @@ public interface PersonStore extends Closeable {
     List<Person> loadAll();
     void add(Person person);
     void add(List<Person> people);
+
+    @Override
+    void close();
 }
